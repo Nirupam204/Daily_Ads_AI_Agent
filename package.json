@@ -1,0 +1,22 @@
+{
+  "name": "cwt-remotion-render",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "remotion:studio": "remotion studio remotion/index.ts",
+    "remotion:render": "node render.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.280"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.280",
+    "@types/node": "^22.15.17",
+    "@types/react": "^18.3.8",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.8.3"
+  }
+}
